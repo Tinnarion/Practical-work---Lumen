@@ -13,6 +13,7 @@
     --background-color: #FFF5F0;
     --accent-color: #FF7931;
     --black-shadow: #451D00;
+    --two-black: #1A0B00;
 }
 
 .container {
@@ -73,6 +74,8 @@ header {
 
 .catalog__container {
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-direction: row;
     gap: 20px;
 }
@@ -106,6 +109,11 @@ header {
 .card__title {
     display: flex;
     flex-grow: 1;
+    margin: 10px;
+}
+
+.card__price {
+    margin: 10px;
 }
 
 .card__btn {
@@ -126,16 +134,56 @@ header {
 .catalog__button {
     display: flex;
     justify-content: center;
-    gap: 56px;
+    align-items: center;
+    gap: 52px;
 }
 
 .catalog__btn {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    padding: 35px, 10px;
     width: 90px;
     height: 52px;
     background-color: var(--accent-color);
     border-radius: 4px;
     border: none;
+    margin-top: 30px;
+}
+
+.catalog__btn:hover,
+.catalog__btn:active,
+.catalog__btn:focus,
+.card__btn:hover,
+.card__btn:active,
+.card__btn:focus {
+    background-color: #fc5800;
+}
+
+.section__feedback {
+    display: flex;
+    width: 100%;
+}
+
+.feedback__intro {
+    width: 45%;
+    margin: 10px;
+    padding: 10px;
+}
+
+.feedback__main {
+    width: 45%;
+    margin: 10px;
+    padding: 10px;
+}
+
+.feedback__img {
+    width: 600px;
+    height: 448px;
+}
+
+.feedback__title {
+    font-weight: 600px;
+    font-size: 80px;
+    height: 180px;
+    line-height: 100%;
+    color: var(--two-black);
+    font-weight: 500;
 }
