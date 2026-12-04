@@ -460,6 +460,17 @@ header {
     width: 385px;
 }
 
+.contacts__email,
+.contacts__tel {
+    text-decoration: none;
+    color: var(--main-text-color);
+}
+
+.contacts__email:hover,
+.contacts__tel:hover {
+    color: var(--accent-color);
+}
+
 .copyright {
     padding: 20px 0;
     background-color: var(--accent-color);
