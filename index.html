@@ -15,57 +15,92 @@
             <h1 class="header__title">Lumen.</h1>
             <nav class="header__mainmenu">
                 <ul>
-                    <li><a href="" class="mainmenu__link">О нас</a></li>
-                    <li><a href="" class="mainmenu__link">Каталог</a></li>
-                    <li><a href="" class="mainmenu__link">Обратная связь</a></li>
+                    <li><a href="#about" class="mainmenu__link">О нас</a></li>
+                    <li><a href="#catalog" class="mainmenu__link">Каталог</a></li>
+                    <li><a href="#feedback" class="mainmenu__link">Обратная связь</a></li>
                 </ul>
             </nav>
         </div>
     </header>
     <main>
         <section class="section banner">
-            <div class="container">
-                2
+            <div class="container banner__container">
+                <div class="banner__content">
+                    <h2 class="banner__title">Lumen<br>Shape</h2>
+                    <a href="#feedback" class="banner__button">связаться</a>
+                </div>
+                <img src="img/banner.jpg" alt="Оранжевый настольный светильник" class="banner__img">
             </div>
         </section>
-        <section class="section about">
+        <section class="section about" id="about">
             <div class="container">
-                3
+                <h2 class="about__title">О нас</h2>
+                <div class="about__intro">
+                    <img src="img/main.jpg" alt="Декоративные светильники в интерьере" class="about__img">
+                    <p class="about__text">Мы создаём современные светильники, объединяя стильный дизайн, качество и надёжность. Наша продукция помогает сделать пространство уютным, функциональным и комфортным для жизни.</p>
+                </div>
+                <div class="about__stats">
+                    <div class="about__stat"><p>10 лет<br>на рынке освещения</p></div>
+                    <div class="about__stat"><p>24<br>месяца гарантии</p></div>
+                    <div class="about__stat"><p>100+<br>уникальных моделей</p></div>
+                    <div class="about__stat"><p>98%<br>довольных покупателей</p></div>
+                    <div class="about__stat"><p>5000+<br>проданных ламп</p></div>
+                </div>
             </div>
         </section>
-        <section class="section__catalog">
+        <section class="section__catalog" id="catalog">
             <div class="container">
                 <h2 class="catalog__title">Каталог</h2>
                 <div class="catalog">
                     <div class="catalog__wrapper">
                         <div class="catalog__container">
                             <div class="catalog__card">
-                                <img src="img/catalog1.jpg" alt="" class="card__img">
+                                <img src="img/catalog1.jpg" alt="Синий настольный светильник" class="card__img">
+                                <button type="button" class="card__btn-add" aria-label="Добавить: Синий светильник">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                        <path d="M21.6667 13.3333H13.3333V21.6667C13.3333 22.1087 13.1577 22.5326 12.8452 22.8452C12.5326 23.1577 12.1087 23.3333 11.6667 23.3333C11.2246 23.3333 10.8007 23.1577 10.4882 22.8452C10.1756 22.5326 10 22.1087 10 21.6667V13.3333H1.66667C1.22464 13.3333 0.800716 13.1577 0.488156 12.8452C0.175595 12.5326 0 12.1087 0 11.6667C0 11.2246 0.175595 10.8007 0.488156 10.4882C0.800716 10.1756 1.22464 10 1.66667 10H10V1.66667C10 1.22464 10.1756 0.800715 10.4882 0.488155C10.8007 0.175594 11.2246 0 11.6667 0C12.1087 0 12.5326 0.175594 12.8452 0.488155C13.1577 0.800715 13.3333 1.22464 13.3333 1.66667V10H21.6667C22.1087 10 22.5326 10.1756 22.8452 10.4882C23.1577 10.8007 23.3333 11.2246 23.3333 11.6667C23.3333 12.1087 23.1577 12.5326 22.8452 12.8452C22.5326 13.1577 22.1087 13.3333 21.6667 13.3333Z" fill="currentColor" />
+                                    </svg>
+                                </button>
                                 <h3 class="card__title">Where Shadows Learn to Dance</h3>
                                 <p class="card__price">2000₽</p>
-                                <button class="card__btn">cвязаться</button>
+                                <button type="button" class="card__btn">связаться</button>
                             </div>
                             <div class="catalog__card">
-                                <img src="img/catalog2.jpg" alt="" class="card__img">
+                                <img src="img/catalog2.jpg" alt="Оранжевый настольный светильник" class="card__img">
+                                <button type="button" class="card__btn-add" aria-label="Добавить: Оранжевый светильник">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                        <path d="M21.6667 13.3333H13.3333V21.6667C13.3333 22.1087 13.1577 22.5326 12.8452 22.8452C12.5326 23.1577 12.1087 23.3333 11.6667 23.3333C11.2246 23.3333 10.8007 23.1577 10.4882 22.8452C10.1756 22.5326 10 22.1087 10 21.6667V13.3333H1.66667C1.22464 13.3333 0.800716 13.1577 0.488156 12.8452C0.175595 12.5326 0 12.1087 0 11.6667C0 11.2246 0.175595 10.8007 0.488156 10.4882C0.800716 10.1756 1.22464 10 1.66667 10H10V1.66667C10 1.22464 10.1756 0.800715 10.4882 0.488155C10.8007 0.175594 11.2246 0 11.6667 0C12.1087 0 12.5326 0.175594 12.8452 0.488155C13.1577 0.800715 13.3333 1.22464 13.3333 1.66667V10H21.6667C22.1087 10 22.5326 10.1756 22.8452 10.4882C23.1577 10.8007 23.3333 11.2246 23.3333 11.6667C23.3333 12.1087 23.1577 12.5326 22.8452 12.8452C22.5326 13.1577 22.1087 13.3333 21.6667 13.3333Z" fill="currentColor" />
+                                    </svg>
+                                </button>
                                 <h3 class="card__title">The Long Echo of Evening</h3>
                                 <p class="card__price">2000₽</p>
-                                <button class="card__btn">cвязаться</button>
+                                <button type="button" class="card__btn">связаться</button>
                             </div>
                             <div class="catalog__card">
-                                <img src="img/catalog3.jpg" alt="" class="card__img">
+                                <img src="img/catalog3.jpg" alt="Подвесной светильник с оранжевыми лампами" class="card__img">
+                                <button type="button" class="card__btn-add" aria-label="Добавить: Подвесной светильник">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                        <path d="M21.6667 13.3333H13.3333V21.6667C13.3333 22.1087 13.1577 22.5326 12.8452 22.8452C12.5326 23.1577 12.1087 23.3333 11.6667 23.3333C11.2246 23.3333 10.8007 23.1577 10.4882 22.8452C10.1756 22.5326 10 22.1087 10 21.6667V13.3333H1.66667C1.22464 13.3333 0.800716 13.1577 0.488156 12.8452C0.175595 12.5326 0 12.1087 0 11.6667C0 11.2246 0.175595 10.8007 0.488156 10.4882C0.800716 10.1756 1.22464 10 1.66667 10H10V1.66667C10 1.22464 10.1756 0.800715 10.4882 0.488155C10.8007 0.175594 11.2246 0 11.6667 0C12.1087 0 12.5326 0.175594 12.8452 0.488155C13.1577 0.800715 13.3333 1.22464 13.3333 1.66667V10H21.6667C22.1087 10 22.5326 10.1756 22.8452 10.4882C23.1577 10.8007 23.3333 11.2246 23.3333 11.6667C23.3333 12.1087 23.1577 12.5326 22.8452 12.8452C22.5326 13.1577 22.1087 13.3333 21.6667 13.3333Z" fill="currentColor" />
+                                    </svg>
+                                </button>
                                 <h3 class="card__title">Still</h3>
                                 <p class="card__price">2000₽</p>
-                                <button class="card__btn">cвязаться</button>
+                                <button type="button" class="card__btn">связаться</button>
                             </div>
                             <div class="catalog__card">
-                                <img src="img/catalog4.jpg" alt="" class="card__img">
+                                <img src="img/catalog4.jpg" alt="Розовый декоративный светильник" class="card__img">
+                                <button type="button" class="card__btn-add" aria-label="Добавить: Розовый светильник">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                        <path d="M21.6667 13.3333H13.3333V21.6667C13.3333 22.1087 13.1577 22.5326 12.8452 22.8452C12.5326 23.1577 12.1087 23.3333 11.6667 23.3333C11.2246 23.3333 10.8007 23.1577 10.4882 22.8452C10.1756 22.5326 10 22.1087 10 21.6667V13.3333H1.66667C1.22464 13.3333 0.800716 13.1577 0.488156 12.8452C0.175595 12.5326 0 12.1087 0 11.6667C0 11.2246 0.175595 10.8007 0.488156 10.4882C0.800716 10.1756 1.22464 10 1.66667 10H10V1.66667C10 1.22464 10.1756 0.800715 10.4882 0.488155C10.8007 0.175594 11.2246 0 11.6667 0C12.1087 0 12.5326 0.175594 12.8452 0.488155C13.1577 0.800715 13.3333 1.22464 13.3333 1.66667V10H21.6667C22.1087 10 22.5326 10.1756 22.8452 10.4882C23.1577 10.8007 23.3333 11.2246 23.3333 11.6667C23.3333 12.1087 23.1577 12.5326 22.8452 12.8452C22.5326 13.1577 22.1087 13.3333 21.6667 13.3333Z" fill="currentColor" />
+                                    </svg>
+                                </button>
                                 <h3 class="card__title">Dusk</h3>
                                 <p class="card__price">2000₽</p>
-                                <button class="card__btn">cвязаться</button>
+                                <button type="button" class="card__btn">связаться</button>
                             </div>
                         </div>
                         <div class="catalog__button">
-                            <button class="catalog__btn" aria-label="назад">
+                            <button type="button" class="catalog__btn" aria-label="назад">
                                 <svg width="14" height="27" viewBox="0 0 14 27" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
@@ -73,7 +108,7 @@
                                         fill="white" />
                                 </svg>
                             </button>
-                            <button class="catalog__btn" aria-label="вперёд">
+                            <button type="button" class="catalog__btn" aria-label="вперёд">
                                 <svg width="14" height="27" viewBox="0 0 14 27" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
@@ -86,28 +121,32 @@
                 </div>
             </div>
         </section>
-        <section class="section__feedback">
+        <section class="section__feedback" id="feedback">
             <div class="container">
                 <div class="feedback__intro">
                     <h2 class="feedback__title">Остались вопросы?</h2>
-                    <img src="/img/feedback.jpg" alt="" class="feedback__img">
+                    <img src="img/feedback.jpg" alt="Разноцветные настольные светильники" class="feedback__img">
                 </div>
                 <div class="feedback__main">
                     <form action="" class="feedback__form">
                         <div class="form__item">
-                            <input type="text" class="form__elem form__input" type="text" name="name">
+                            <input type="text" class="form__elem form__input" name="name" placeholder="имя" aria-label="Имя" required>
+                            <svg class="form__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="4" /><path d="M4 21v-2a8 8 0 0 1 16 0v2z" /></svg>
                         </div>
                         <div class="form__item">
-                            <input type="text" class="form__elem form__input" type="tel" name="phone">
+                            <input type="tel" class="form__elem form__input" name="phone" placeholder="телефон" aria-label="Телефон" required>
+                            <svg class="form__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 3h3l2 5-2 2c1.2 2.4 3.6 4.8 6 6l2-2 5 2v3a2 2 0 0 1-2 2C10 20 4 14 3 5a2 2 0 0 1 2-2z" /></svg>
                         </div>
                         <div class="form__item">
-                            <input type="text" class="form__elem form__input" type="email" name="mail">
+                            <input type="email" class="form__elem form__input" name="mail" placeholder="email" aria-label="Электронная почта" required>
+                            <svg class="form__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="1" /><path d="m3 6 9 7 9-7" /></svg>
                         </div>
                         <div class="form__item">
-                            <textarea type="text" class="form__elem form__textarea" type="message"></textarea>
+                            <textarea class="form__elem form__textarea" name="message" placeholder="напишите ваш вопрос" aria-label="Ваш вопрос" required></textarea>
+                            <svg class="form__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="m4 17-1 4 4-1L20 7a2 2 0 0 0-3-3L4 17z" /><path d="m15 6 3 3" /></svg>
                         </div>
                         <div class="form__item">
-                            <input type="submit" class="form__elem form__submit" type="submit" value="отправить">
+                            <input type="submit" class="form__elem form__submit" value="отправить">
                         </div>
                     </form>
                 </div>
@@ -117,12 +156,21 @@
     <footer>
         <section class="section contacts">
             <div class="container">
-                6
+                <h2 class="contacts__title">Lumen.</h2>
+                <div class="contacts__content">
+                    <p class="contacts__description">Создаём уют с помощью света. Декоративные светильники ручной работы и премиальные коллекции для тех, кто ценит детали.</p>
+                    <div class="contacts__info">
+                        <p>+7 (999) 123-45-67</p>
+                        <p>hello@yoursite.ru</p>
+                        <p>Бесплатная доставка<br>по РФ от 5 000₽</p>
+                        <p>Обработка заказов: 24/7</p>
+                    </div>
+                </div>
             </div>
         </section>
         <section class="section copyright">
             <div class="container">
-                7
+                <p>@Lumen.2026</p>
             </div>
         </section>
     </footer>
